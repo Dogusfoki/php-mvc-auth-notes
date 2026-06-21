@@ -1,0 +1,17 @@
+{
+  "tailwindCSS.includeLanguages": {
+    "php": "html",
+    "plaintext": "html"
+  },
+  "tailwindCSS.experimental.classRegex": [
+    ["class\\s*=\\s*[\"']([^\"']*)[\"']", "class"],
+    ["className\\s*=\\s*[\"']([^\"']*)[\"']", "className"],
+    ["class:\\s*[\"']([^\"']*)[\"']", "class"],
+    ["class=\"([^\"]*)\""]
+  ],
+  "tailwindCSS.emmetCompletions": true,
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "editor.inlineSuggest.enabled": true
+}
