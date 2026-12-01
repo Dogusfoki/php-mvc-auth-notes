@@ -12,8 +12,8 @@
     <div class="bg-gray-50 border border-gray-200 rounded-lg p-6">
         <p class="text-gray-700">
             <span class="font-semibold">Email:</span> 
-            <a href="mailto:dogus.foki6666@gmail.com" class="text-blue-600 hover:underline">
-                dogus.foki6666@gmail.com
+            <a href="mailto:dogus.foki.dev@gmail.com" class="text-blue-600 hover:underline">
+                dogus.foki.dev@gmail.com
             </a>
         </p>
         <p class="text-gray-500 text-sm mt-4">
