@@ -9,11 +9,11 @@ class LoginForm
     public function validate($email, $password)
     {
         if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-            $this->errors['password'] = 'Please enter a valid email address.';
+            $this->errors['email'] = 'Please enter a valid email address.';
         }
 
-        if (strlen($password) < 3) {
-            $this->errors['password'] = 'Password must be at least 3 characters.';
+        if (strlen($password) < 8) {
+            $this->errors['password'] = 'Password must be at least 8 characters.';
         }
         return empty($this->errors);
 

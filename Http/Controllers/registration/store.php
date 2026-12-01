@@ -15,8 +15,8 @@ if (!Validator::email($email)) {
     $errors['email'] = 'Please enter a valid email address.';
 }
 
-if (!Validator::string($password, 7, 225)) {
-    $errors['password'] = 'Password must be at least 7 characters.';
+if (!Validator::string($password, 8, 225)) {
+    $errors['password'] = 'Password must be at least 8 characters.';
 }
 
 if (!empty($errors)) {
